@@ -136,4 +136,4 @@ python agentskill/scripts/advanced_phylogeny.py validate-tree \
 
 ## License
 
-No license is declared in this repository. Contact the repository owner before redistributing or incorporating the package into another project.
+MIT License. See [LICENSE](LICENSE).
