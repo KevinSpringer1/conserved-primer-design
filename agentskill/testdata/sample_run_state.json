@@ -1,0 +1,18 @@
+{
+  "runs": [
+    {
+      "name": "primer_site_standard",
+      "mode": "primer_site",
+      "profile": "standard",
+      "run_id": "run_ok",
+      "status": "succeeded"
+    },
+    {
+      "name": "phylo_guide_standard",
+      "mode": "phylo_guide",
+      "profile": "standard",
+      "run_id": "run_wait",
+      "status": "running"
+    }
+  ]
+}

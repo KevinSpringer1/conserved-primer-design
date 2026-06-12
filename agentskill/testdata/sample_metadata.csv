@@ -1,0 +1,7 @@
+accession,species,group,host,country,collection_date,length,n_fraction,is_complete,sequence_hash
+EXA001,Example virus,GenotypeA,Human,SG,2024-01-05,250,0.00,true,hash_a1
+EXA002,Example virus,GenotypeA,Human,SG,2024-02-10,250,0.01,true,hash_a2
+EXB001,Example virus,GenotypeB,Human,US,2023-11-20,250,0.00,true,hash_b1
+BAD001,Other virus,GenotypeA,Human,SG,2024-01-05,250,0.00,true,hash_bad
+LOWN001,Example virus,GenotypeA,Human,SG,2024-01-05,250,0.40,true,hash_lown
+DUP001,Example virus,GenotypeA,Human,SG,2024-01-05,250,0.00,true,hash_a1

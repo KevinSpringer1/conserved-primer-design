@@ -1,0 +1,24 @@
+{
+  "species": "Example virus",
+  "target_group": "GenotypeA",
+  "references": [
+    {
+      "title": "Example virus genotype definitions",
+      "doi": "10.0000/example",
+      "pmid": "12345678",
+      "note": "Defines GenotypeA and GenotypeB for fixture tests"
+    }
+  ],
+  "groups": [
+    {
+      "name": "GenotypeA",
+      "kind": "genotype",
+      "seq_ids": ["EXA001", "EXA002"]
+    },
+    {
+      "name": "GenotypeB",
+      "kind": "background",
+      "seq_ids": ["EXB001"]
+    }
+  ]
+}
